@@ -2,6 +2,8 @@
 
 `@sentry/node` 11 parses and reprints Prisma 8's 490 KB client file each time a process loads it, to add the diagnostics channels `prismaIntegration` listens to. Removing `prismaIntegration` doesn't stop it, so an app that doesn't want Prisma spans still pays for them in every new process.
 
+Reported in [getsentry/sentry-javascript#27863](https://github.com/getsentry/sentry-javascript/issues/27863).
+
 ## Reproduction
 
 ```sh
