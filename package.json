@@ -1,0 +1,12 @@
+{
+  "name": "sentry-prisma8-startup-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node compare.mjs"
+  },
+  "dependencies": {
+    "@prisma/orm-postgres": "8.0.1",
+    "@sentry/node": "11.29.0"
+  }
+}
